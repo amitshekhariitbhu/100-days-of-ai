@@ -123,7 +123,7 @@ A raw pre-trained model is not a helpful assistant. In this phase, we will learn
 | 46 | PPO | [Proximal Policy Optimization (PPO)](https://outcomeschool.com/blog/proximal-policy-optimization-ppo) |
 | 47 | DPO | [Direct Preference Optimization (DPO)](https://outcomeschool.com/blog/direct-preference-optimization-dpo) |
 | 48 | GRPO | [Group Relative Policy Optimization (GRPO)](https://outcomeschool.com/blog/group-relative-policy-optimization-grpo) |
-| 49 | LoRA | [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms) |
+| 49 | LoRA | [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms) and [How does QLoRA fine-tune on one GPU?](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora) |
 | 50 | Knowledge Distillation | [How does Knowledge Distillation work?](https://outcomeschool.com/blog/how-does-knowledge-distillation-work) |
 | 51 | Continual Learning | [Continual Learning in LLMs](https://outcomeschool.com/blog/continual-learning-in-llms) |
 | 52 | Revision | Revise Days 44-51 and write the RLHF, PPO, DPO, GRPO story in your own words (no new reading) |
